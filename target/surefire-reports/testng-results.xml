@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-16T16:55:58 IST" name="QuizMaster Pro Test Suite" finished-at="2026-01-16T16:56:47 IST" duration-ms="49357">
+    <groups>
+    </groups>
+    <test started-at="2026-01-16T16:55:58 IST" name="Quiz Application Tests" finished-at="2026-01-16T16:56:47 IST" duration-ms="49357">
+      <class name="tests.QuizAutomationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.QuizAutomationTest@6f1de4c7]" started-at="2026-01-16T16:55:58 IST" name="setUp" finished-at="2026-01-16T16:56:00 IST" duration-ms="1430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testVerifyLandingPage()[pri:1, instance:tests.QuizAutomationTest@6f1de4c7]" started-at="2026-01-16T16:56:00 IST" name="testVerifyLandingPage" description="Verify the landing page loads correctly with all elements" finished-at="2026-01-16T16:56:02 IST" duration-ms="2014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerifyLandingPage -->
+        <test-method signature="testStartQuiz()[pri:2, instance:tests.QuizAutomationTest@6f1de4c7]" started-at="2026-01-16T16:56:02 IST" name="testStartQuiz" description="Start quiz by selecting category and difficulty" finished-at="2026-01-16T16:56:06 IST" depends-on-methods="tests.QuizAutomationTest.testVerifyLandingPage" duration-ms="4398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStartQuiz -->
+        <test-method signature="testQuestionNavigationAndAnswerSelection()[pri:3, instance:tests.QuizAutomationTest@6f1de4c7]" started-at="2026-01-16T16:56:06 IST" name="testQuestionNavigationAndAnswerSelection" description="Navigate through questions and select answers" finished-at="2026-01-16T16:56:36 IST" depends-on-methods="tests.QuizAutomationTest.testStartQuiz" duration-ms="30343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQuestionNavigationAndAnswerSelection -->
+        <test-method signature="testSubmitQuiz()[pri:4, instance:tests.QuizAutomationTest@6f1de4c7]" started-at="2026-01-16T16:56:36 IST" name="testSubmitQuiz" description="Submit the quiz after answering all questions" finished-at="2026-01-16T16:56:41 IST" depends-on-methods="tests.QuizAutomationTest.testQuestionNavigationAndAnswerSelection" duration-ms="4753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSubmitQuiz -->
+        <test-method signature="testScoreCalculation()[pri:5, instance:tests.QuizAutomationTest@6f1de4c7]" started-at="2026-01-16T16:56:41 IST" name="testScoreCalculation" description="Verify result analysis with score calculation" finished-at="2026-01-16T16:56:46 IST" depends-on-methods="tests.QuizAutomationTest.testSubmitQuiz" duration-ms="4979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testScoreCalculation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.QuizAutomationTest@6f1de4c7]" started-at="2026-01-16T16:56:46 IST" name="tearDown" finished-at="2026-01-16T16:56:47 IST" duration-ms="1217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.QuizAutomationTest -->
+    </test> <!-- Quiz Application Tests -->
+  </suite> <!-- QuizMaster Pro Test Suite -->
+</testng-results>
